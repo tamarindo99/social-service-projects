@@ -1,0 +1,3 @@
+brew install tesseract
+brew install tesseract-lang
+brew install poppler
